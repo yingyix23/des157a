@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Game of Pig</title>
+
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css" rel="stylesheet">
+
+        <!-- google fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
+
+        <link href="styles.css" rel="stylesheet">
+        <script src="script.js" defer></script>
+    </head>
+
+    <body>
+        <main>
+            
+
+            <form id="gamestart">
+                <h1>Game of Pig</h1>
+                <p class="rulesleft">
+                    Two players take turns rolling two dice.
+                    Add the total to your score. If either die shows a 1,
+                    you earn no points and your turn ends.
+                </p>
+
+                <p class="rulesright">
+                    After scoring, roll again or pass.
+                    Two ones reset your score to 0 and end your turn.
+                    First to 30 or more wins!
+                </p>
+
+                <p class="firstfield">
+                    <label for="player1">Player 1</label>
+                    <input type="text" id="player1" placeholder="e.g. Banana" maxlength="13" required>
+                </p>
+
+                <p class="secondfield">
+                    <label for="player2">Player 2</label>
+                    <input type="text" id="player2" placeholder="e.g. Apple" maxlength="13" required>
+                </p>
+
+                <button type="submit" id="startgame">START</button>
+            </form>
+
+            <div id="game"></div>
+            <div id="actions" hidden>
+                <button type="button" id="roll">
+                    <img src="images/button.png" alt="">
+                    <span id="rollText">Roll dice</span>
+                </button>
+
+                <button type="button" id="pass" disabled>Pass →</button>
+            </div>
+            <div id="score"></div>
+
+            <footer hidden>
+                <h2>Game of Pig</h2>
+            </footer>
+        </main>
+
+    </body>
+</html>
